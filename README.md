@@ -57,39 +57,39 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-184%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-184%20hrs%2045%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   3 hrs 9 mins    █████████████░░░░░░░░░░░░  50.34 %
-JavaScript              1 hr 21 mins    █████░░░░░░░░░░░░░░░░░░░░  21.68 %
-Markdown                1 hr 16 mins    █████░░░░░░░░░░░░░░░░░░░░  20.34 %
-PHP                     15 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.08 %
-CSS                     10 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   2.86 %
+Other                   3 hrs 4 mins    ██████████████░░░░░░░░░░░  57.26 %
+JavaScript              1 hr 21 mins    ██████░░░░░░░░░░░░░░░░░░░  25.38 %
+Markdown                34 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.65 %
+PHP                     13 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.30 %
+CSS                     5 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.60 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 16 mins (100.00%)
+⏱ AI Coding Time: 5 hrs 21 mins (100.00%)
 
-✍️ 1,314 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 1,052 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 3,216,888 Input Tokens, 345,602 Output Tokens
+🔤 2,546,821 Input Tokens, 285,317 Output Tokens
 
-💵 $25.92 Estimated AI Cost This Week
+💵 $21.69 Estimated AI Cost This Week
 
-🧠 23 AI Sessions, 69 AI Prompts
+🧠 21 AI Sessions, 62 AI Prompts
 
-GPT                     1,086 lines     █████████████████████░░░░  82.15 %
-Hermes-Agent            236 lines       ████░░░░░░░░░░░░░░░░░░░░░  17.85 %
+GPT                     824 lines       ███████████████████░░░░░░  77.74 %
+Hermes-Agent            236 lines       ██████░░░░░░░░░░░░░░░░░░░  22.26 %
 DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 262 characters per prompt
+📚 Concise Prompter — average 268 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
