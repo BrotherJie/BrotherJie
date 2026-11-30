@@ -63,29 +63,27 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 
 ```text
 💬 Programming Languages: 
-Other                   3 hrs 4 mins    ██████████████░░░░░░░░░░░  57.26 %
-JavaScript              1 hr 21 mins    ██████░░░░░░░░░░░░░░░░░░░  25.38 %
-Markdown                34 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.65 %
-PHP                     13 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.30 %
-CSS                     5 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.60 %
+Other                   3 hrs 4 mins    ██████████████░░░░░░░░░░░  57.62 %
+JavaScript              1 hr 21 mins    ██████░░░░░░░░░░░░░░░░░░░  25.54 %
+Markdown                33 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.40 %
+PHP                     13 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.33 %
+CSS                     5 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.61 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 21 mins (100.00%)
+⏱ AI Coding Time: 5 hrs 19 mins (100.00%)
 
-✍️ 1,052 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 816 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,546,821 Input Tokens, 285,317 Output Tokens
+🔤 2,469,828 Input Tokens, 267,490 Output Tokens
 
-💵 $21.69 Estimated AI Cost This Week
+💵 $15.50 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 62 AI Prompts
+🧠 20 AI Sessions, 62 AI Prompts
 
-GPT                     824 lines       ███████████████████░░░░░░  77.74 %
-Hermes-Agent            236 lines       ██████░░░░░░░░░░░░░░░░░░░  22.26 %
-DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+GPT                     824 lines       █████████████████████████ 100.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
