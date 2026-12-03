@@ -57,39 +57,37 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-184%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-186%20hrs%2054%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   2 hrs 41 mins   █████████████████░░░░░░░░  68.19 %
-Bash                    45 mins         █████░░░░░░░░░░░░░░░░░░░░  19.10 %
-JavaScript              21 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   9.16 %
-PHP                     4 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.86 %
-Python                  1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.67 %
+Other                   3 hrs           ████████████████████░░░░░  79.49 %
+Bash                    45 mins         █████░░░░░░░░░░░░░░░░░░░░  20.02 %
+YAML                    1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.49 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 57 mins (100.00%)
+⏱ AI Coding Time: 3 hrs 46 mins (100.00%)
 
-✍️ 405 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 2 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 1,651,412 Input Tokens, 143,240 Output Tokens
+🔤 810,239 Input Tokens, 62,192 Output Tokens
 
-💵 $11.69 Estimated AI Cost This Week
+💵 $5.31 Estimated AI Cost This Week
 
-🧠 27 AI Sessions, 50 AI Prompts
+🧠 29 AI Sessions, 48 AI Prompts
 
-GPT                     411 lines       █████████████████████████  99.52 %
-Hermes-Agent            2 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.48 %
+Hermes-Agent            2 lines         █████████████████████████ 100.00 %
+GPT                     0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 GLM                     0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 356 characters per prompt
+📚 Concise Prompter — average 353 characters per prompt
 🔁 Iterative Prompter — average 2.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
