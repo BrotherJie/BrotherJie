@@ -63,35 +63,36 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 
 ```text
 💬 Programming Languages: 
-Other                   6 hrs 25 mins   ██████████████████████░░░  86.68 %
-JSON                    41 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   9.32 %
-Markdown                16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   3.75 %
-Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.15 %
-Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.11 %
+Other                   5 hrs 25 mins   █████████████████████░░░░  84.60 %
+JSON                    41 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.77 %
+Markdown                16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.33 %
+Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.17 %
+Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 24 mins (100.00%)
+⏱ AI Coding Time: 6 hrs 24 mins (100.00%)
 
 ✍️ 435 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,620,176 Input Tokens, 257,862 Output Tokens
+🔤 2,454,837 Input Tokens, 244,159 Output Tokens
 
-💵 $32.52 Estimated AI Cost This Week
+💵 $31.49 Estimated AI Cost This Week
 
-🧠 38 AI Sessions, 111 AI Prompts
+🧠 37 AI Sessions, 105 AI Prompts
 
 Hermes-Agent            330 lines       ███████████████████░░░░░░  75.86 %
 GPT                     105 lines       ██████░░░░░░░░░░░░░░░░░░░  24.14 %
 DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Antigravity-Cli         0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 208 characters per prompt
+📚 Concise Prompter — average 232 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
