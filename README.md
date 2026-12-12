@@ -57,34 +57,33 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-195%20hrs%202%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-195%20hrs%2038%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   5 hrs 25 mins   █████████████████████░░░░  84.60 %
-JSON                    41 mins         ███░░░░░░░░░░░░░░░░░░░░░░  10.77 %
-Markdown                16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   4.33 %
-Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.17 %
-Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
+Other                   4 hrs 36 mins   ███████████████████████░░  93.95 %
+Markdown                16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   5.66 %
+Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.23 %
+Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.17 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 24 mins (100.00%)
+⏱ AI Coding Time: 4 hrs 54 mins (100.00%)
 
-✍️ 435 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 365 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,454,837 Input Tokens, 244,159 Output Tokens
+🔤 1,985,577 Input Tokens, 204,288 Output Tokens
 
-💵 $31.49 Estimated AI Cost This Week
+💵 $28.70 Estimated AI Cost This Week
 
-🧠 37 AI Sessions, 105 AI Prompts
+🧠 32 AI Sessions, 81 AI Prompts
 
-Hermes-Agent            330 lines       ███████████████████░░░░░░  75.86 %
-GPT                     105 lines       ██████░░░░░░░░░░░░░░░░░░░  24.14 %
+Hermes-Agent            330 lines       ███████████████████████░░  90.41 %
+GPT                     35 lines        ██░░░░░░░░░░░░░░░░░░░░░░░   9.59 %
 DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
@@ -92,7 +91,7 @@ Antigravity-Cli         0 lines         ░░░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 232 characters per prompt
+📚 Concise Prompter — average 257 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
