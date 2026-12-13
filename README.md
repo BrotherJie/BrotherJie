@@ -63,27 +63,27 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 
 ```text
 💬 Programming Languages: 
-Other                   4 hrs 36 mins   ███████████████████████░░  93.95 %
-Markdown                16 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   5.66 %
-Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.23 %
-Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.17 %
+Other                   6 hrs           █████████████████████████  99.40 %
+Markdown                1 min           ░░░░░░░░░░░░░░░░░░░░░░░░░   0.28 %
+Text                    0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.18 %
+Python                  0 secs          ░░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 54 mins (100.00%)
+⏱ AI Coding Time: 6 hrs 3 mins (100.00%)
 
-✍️ 365 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 330 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 1,985,577 Input Tokens, 204,288 Output Tokens
+🔤 2,241,071 Input Tokens, 231,904 Output Tokens
 
-💵 $28.70 Estimated AI Cost This Week
+💵 $38.10 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 81 AI Prompts
+🧠 36 AI Sessions, 94 AI Prompts
 
-Hermes-Agent            330 lines       ███████████████████████░░  90.41 %
-GPT                     35 lines        ██░░░░░░░░░░░░░░░░░░░░░░░   9.59 %
+Hermes-Agent            330 lines       █████████████████████████ 100.00 %
+GPT                     0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
@@ -91,7 +91,7 @@ Antigravity-Cli         0 lines         ░░░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 257 characters per prompt
+📚 Concise Prompter — average 241 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
