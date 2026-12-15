@@ -57,37 +57,35 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-197%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-198%20hrs%207%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   6 hrs 6 mins    █████████████████████████  98.31 %
-Python                  6 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.69 %
+Other                   3 hrs 59 mins   ████████████████████████░  97.44 %
+Python                  6 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   2.56 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 12 mins (100.00%)
+⏱ AI Coding Time: 4 hrs 5 mins (100.00%)
 
 ✍️ 16 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,150,545 Input Tokens, 221,638 Output Tokens
+🔤 1,159,821 Input Tokens, 140,181 Output Tokens
 
-💵 $40.12 Estimated AI Cost This Week
+💵 $36.38 Estimated AI Cost This Week
 
-🧠 35 AI Sessions, 96 AI Prompts
+🧠 24 AI Sessions, 62 AI Prompts
 
 GPT                     16 lines        █████████████████████████ 100.00 %
-Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
-Antigravity-Cli         0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 223 characters per prompt
+📚 Concise Prompter — average 297 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
