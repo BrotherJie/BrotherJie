@@ -57,35 +57,40 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-198%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-198%20hrs%2046%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   3 hrs 59 mins   ████████████████████████░  97.44 %
-Python                  6 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   2.56 %
+Other                   3 hrs 45 mins   █████████████████░░░░░░░░  68.44 %
+Markdown                44 mins         ███░░░░░░░░░░░░░░░░░░░░░░  13.65 %
+Python                  41 mins         ███░░░░░░░░░░░░░░░░░░░░░░  12.72 %
+JSON                    7 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   2.34 %
+JavaScript              3 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   1.05 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 5 mins (100.00%)
+⏱ AI Coding Time: 5 hrs 29 mins (100.00%)
 
-✍️ 16 lines written by AI, 0 lines written by hand (100.00% AI-written)
+✍️ 311 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 1,159,821 Input Tokens, 140,181 Output Tokens
+🔤 1,347,798 Input Tokens, 162,705 Output Tokens
 
-💵 $36.38 Estimated AI Cost This Week
+💵 $43.91 Estimated AI Cost This Week
 
-🧠 24 AI Sessions, 62 AI Prompts
+🧠 28 AI Sessions, 81 AI Prompts
 
-GPT                     16 lines        █████████████████████████ 100.00 %
+K                       137 lines       ██████████████████████░░░  86.71 %
+GPT                     16 lines        ███░░░░░░░░░░░░░░░░░░░░░░  10.13 %
+DeepSeek                5 lines         █░░░░░░░░░░░░░░░░░░░░░░░░   3.16 %
 M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 297 characters per prompt
+📚 Concise Prompter — average 181 characters per prompt
 🔁 Iterative Prompter — average 3.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
