@@ -57,37 +57,39 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-220%20hrs%203%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-221%20hrs%2044%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   12 hrs 41 mins  ████████████████████░░░░░  81.97 %
-Python                  1 hr 46 mins    ███░░░░░░░░░░░░░░░░░░░░░░  11.43 %
-Markdown                1 hr 1 min      ██░░░░░░░░░░░░░░░░░░░░░░░   6.61 %
+Other                   13 hrs 23 mins  ████████████████████░░░░░  81.80 %
+Python                  1 hr 46 mins    ███░░░░░░░░░░░░░░░░░░░░░░  10.81 %
+Markdown                1 hr 12 mins    ██░░░░░░░░░░░░░░░░░░░░░░░   7.39 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 29 mins (100.00%)
+⏱ AI Coding Time: 16 hrs 22 mins (100.00%)
 
 ✍️ 1,372 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,470,693 Input Tokens, 425,642 Output Tokens
+🔤 2,615,013 Input Tokens, 467,995 Output Tokens
 
-💵 $90.41 Estimated AI Cost This Week
+💵 $97.57 Estimated AI Cost This Week
 
-🧠 53 AI Sessions, 211 AI Prompts
+🧠 61 AI Sessions, 236 AI Prompts
 
 GPT                     1,372 lines     █████████████████████████ 100.00 %
+Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
+Antigravity-Cli         0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 DeepSeek                0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 M                       0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 314 characters per prompt
+📚 Concise Prompter — average 247 characters per prompt
 🔁 Iterative Prompter — average 4.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
