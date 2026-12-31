@@ -57,29 +57,29 @@ I'm a software engineer based in Shanghai. I enjoy turning ideas into reliable, 
 <summary>Weekly coding activity</summary>
 
 <!--START_SECTION:waka-->
-![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-230%20hrs%2026%20mins-blue?style=flat)
+![AI Code Time](https://img.shields.io/badge/AI%20Code%20Time-231%20hrs%2021%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Other                   9 hrs 49 mins   ██████████████████████░░░  87.12 %
-Markdown                52 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   7.73 %
-Python                  34 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   5.15 %
+Other                   9 hrs 11 mins   ██████████████████████░░░  86.33 %
+Markdown                52 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   8.20 %
+Python                  34 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   5.47 %
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 17 mins (100.00%)
+⏱ AI Coding Time: 10 hrs 38 mins (100.00%)
 
 ✍️ 435 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
-🔤 2,968,701 Input Tokens, 426,366 Output Tokens
+🔤 2,994,294 Input Tokens, 436,603 Output Tokens
 
-💵 $83.50 Estimated AI Cost This Week
+💵 $84.83 Estimated AI Cost This Week
 
-🧠 63 AI Sessions, 230 AI Prompts
+🧠 63 AI Sessions, 223 AI Prompts
 
 GPT                     435 lines       █████████████████████████ 100.00 %
 Gemini                  0 lines         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.00 %
@@ -89,7 +89,7 @@ M                       0 lines         ░░░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.00% of written lines came from AI
-📚 Concise Prompter — average 280 characters per prompt
+📚 Concise Prompter — average 303 characters per prompt
 🔁 Iterative Prompter — average 4.00 prompts per session
 🚀 High AI Trust — 0.00% of changed lines were hand-edited
 ```
